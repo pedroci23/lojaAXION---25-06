@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;    
+}
+
+/******HEADER******/
+header{
+    width: 100%;
+    background-color: blue;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+}
+
+#logo{
+    flex-grow: 1;
+    height: 80%;
+    border: 1px solid black;
+    background-color: aqua;     
+}
+#menu{
+    flex-grow: 3;
+    height: 80%;
+    border: 1px solid black;
+}
+#botao{
+    flex-grow: 1;
+    height: 80%;
+    border: 1px solid black;
+}
+
+/*****SECTION BANNER*******/
+#banner{
+    display: flex;
+}
+
+#texto {
+    height: 40vh;
+    flex-grow: 1;
+    background-color: blanchedalmond;
+}
+
+#imagem{
+    height: 40vh;
+    flex-grow: 2;
+    background-color: rgb(38, 140, 236);
+}
+
+/*****SECTION DESTAQUE*******/
+#destaque{
+    display: flex;
+}
+
+.cards{
+    flex-grow: 1;
+    height: 30vh;
+    background-color: rgb(246, 142, 15);
+    border: 1px solid black;
+}
+
+footer{
+    width: 100%;
+    background-color: blue;
+    height: 15vh;
+}
+
+/*******MEDIA QUERIE********/
+
+/*******RESOLUÇÃO ATÉ 700PX*********/
+/*LOGO FICA EM CIMA 100%, MENU 70% E BOTAO 30%,
+TEXTO SOBRE IMG, DESTAQUE EXIBIÇÃO DE 2 PRODUTOS */
+
+
+@media (max-width: 700px) {
+
+    header{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    /*LOGO FICA EM CIMA 100%*/
+    #logo{
+        width: 100%;
+        text-align: center;
+    }
+
+    /*MENU 70% E BOTAO 30%*/
+    #menu{
+        width: 70%;
+    }
+    #botao{
+        width: 30%;
+    }
+
+    /*TEXTO SOBRE IMG*/
+    #banner{
+        display: flex;
+        flex-direction: column;
+    }
+
+    /*DESTAQUE EXIBIÇÃO DE 2 PRODUTOS*/
+    #destaque{
+        flex-wrap: wrap;
+    }
+
+    .cards{
+        width: 50%;
+    }
+}
+
+/*******RESOLUÇÃO ATÉ 420PX*********/
+/*SUMIR LOGO, TEXTO SOME, DESTAQUE UM EMBAIXO DO OUTRO*/
+
+@media (max-width: 420px) {
+    /*SUMIR LOGO*/
+    #logo{
+        display: none;
+    }
+
+    /*TEXTO SOME*/
+    #texto{
+        display: none;
+    }
+
+    /*DESTAQUE UM EMBAIXO DO OUTRO*/
+    #destaque{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .cards{
+        width: 100%;
+    }
+}
